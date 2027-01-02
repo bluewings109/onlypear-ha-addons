@@ -9,6 +9,7 @@
 | `log_level` | 로그 레벨 |
 | `bolta_api_key` | 볼타 전자계산서 API 키(선택). 비워 두면 볼타 발행을 숨깁니다. `test_`는 테스트, `live_`는 실제 발행 |
 | `bolta_webhook_token` | 볼타 웹훅 주소의 비밀 토큰(선택). 볼타 개발자센터의 웹훅 URL `…/api/v1/webhooks/bolta/<토큰>`과 같은 값 |
+| `bolta_webhook_secret` | 볼타 웹훅 서명키(`whsec_…`). 볼타 개발자센터의 라이브 환경에서 [서명키 교체]로 받습니다. 비워 두면 볼타 웹훅을 모두 거절합니다 |
 | `telegram_bot_token` | 오류 알림을 보낼 텔레그램 봇 토큰(선택). BotFather에서 받습니다 |
 | `telegram_chat_id` | 알림을 받을 텔레그램 채팅 번호(선택). 두 값을 모두 넣어야 알림이 갑니다 |
 | `anthropic_api_key` | AI 질문에 쓰는 Claude API 키(선택). 비워 두면 [질문하기]를 숨깁니다 |
