@@ -1,0 +1,21 @@
+name: 신호등
+description: 잠실·가산 보행자 신호등의 남은 시간
+version: "0.1.0"
+slug: crossy
+url: https://github.com/bluewings109/crossy
+arch:
+  - aarch64
+image: ghcr.io/bluewings109/crossy
+startup: application
+boot: auto
+ports:
+  8000/tcp: 8004
+ports_description:
+  8000/tcp: 웹 화면 (내부망 접속용 호스트 포트)
+options: {}
+schema:
+  # 기본값을 두지 않아서, 설정하지 않으면 HA가 시작을 막는다.
+  tdata_api_key: password
+  login_password: password
+  # 비워 두면 교차로 목록을 자동으로 갱신하지 않는다.
+  data_go_kr_api_key: password?
