@@ -19,11 +19,14 @@ map:
 options:
   database_url: ""
   log_level: info
+  weather_enabled: false
 schema:
   database_url: str
   # 기본값을 두지 않아서, 설정하지 않으면 HA가 add-on 시작을 막는다.
   login_password: password
   log_level: list(debug|info|warning|error)
+  # 웹 홈의 오늘 날씨 (D-133). 켜면 브라우저가 위치 허용을 묻는다.
+  weather_enabled: bool
   # 볼타 전자계산서 (D-86). 비워 두면 볼타 발행을 숨긴다.
   bolta_api_key: password?
   bolta_webhook_token: password?

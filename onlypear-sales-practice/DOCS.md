@@ -10,6 +10,7 @@
 | `source_database_url` | [연습 데이터 초기화]가 복사해 올 운영 DB. 읽기 권한만 있는 계정으로. 예) `postgresql+asyncpg://sales_practice:비밀번호@77b2833f-timescaledb:5432/onlypear_sales` |
 | `login_password` | 연습 서버 로그인 비밀번호(필수). 운영과 다르게 정합니다. |
 | `log_level` | 로그 레벨 |
+| `weather_enabled` | 웹 홈의 날짜 옆에 오늘 날씨를 보일지(기본 꺼짐). 켜면 브라우저가 위치 허용을 묻습니다. https 주소에서만 됩니다 |
 | `bolta_api_key` | 볼타 **테스트** 키(`test_`, 선택). `live_` 키를 넣으면 시작하지 않습니다 |
 | `bolta_webhook_token` | 볼타 웹훅 주소의 비밀 토큰(선택) |
 | `bolta_webhook_secret` | 볼타 웹훅 서명키(`whsec_…`). 볼타 개발자센터의 테스트 환경에서 [서명키 교체]로 받습니다. 비워 두면 볼타 웹훅을 모두 거절합니다 |

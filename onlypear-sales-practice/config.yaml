@@ -20,6 +20,7 @@ options:
   database_url: ""
   source_database_url: ""
   log_level: info
+  weather_enabled: false
 schema:
   # 연습 DB. 예) postgresql+asyncpg://sales_practice:****@77b2833f-timescaledb:5432/onlypear_sales_practice
   database_url: str
@@ -28,6 +29,8 @@ schema:
   # 기본값을 두지 않아서, 설정하지 않으면 HA가 add-on 시작을 막는다. 운영과 다른 비밀번호로.
   login_password: password
   log_level: list(debug|info|warning|error)
+  # 웹 홈의 오늘 날씨 (D-133). 켜면 브라우저가 위치 허용을 묻는다.
+  weather_enabled: bool
   # 볼타 전자계산서 (D-86). 테스트 키(test_)만. live_ 키면 시작하지 않는다.
   bolta_api_key: password?
   bolta_webhook_token: password?

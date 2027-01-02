@@ -7,6 +7,7 @@
 | `database_url` | PostgreSQL 접속 주소. 예) `postgresql+asyncpg://sales:비밀번호@<PostgreSQL add-on 호스트명>:5432/onlypear_sales` |
 | `login_password` | 로그인 비밀번호(필수). 화면에서 가려집니다. 바꾸면 add-on을 다시 시작해야 적용됩니다. |
 | `log_level` | 로그 레벨 |
+| `weather_enabled` | 웹 홈의 날짜 옆에 오늘 날씨를 보일지(기본 꺼짐). 켜면 브라우저가 위치 허용을 묻습니다. https 주소에서만 됩니다 |
 | `bolta_api_key` | 볼타 전자계산서 API 키(선택). 비워 두면 볼타 발행을 숨깁니다. `test_`는 테스트, `live_`는 실제 발행 |
 | `bolta_webhook_token` | 볼타 웹훅 주소의 비밀 토큰(선택). 볼타 개발자센터의 웹훅 URL `…/api/v1/webhooks/bolta/<토큰>`과 같은 값 |
 | `bolta_webhook_secret` | 볼타 웹훅 서명키(`whsec_…`). 볼타 개발자센터의 라이브 환경에서 [서명키 교체]로 받습니다. 비워 두면 볼타 웹훅을 모두 거절합니다 |
