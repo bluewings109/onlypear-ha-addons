@@ -1,6 +1,6 @@
 name: 신호등
 description: 잠실·가산 보행자 신호등의 남은 시간
-version: "0.1.0"
+version: "0.2.0"
 slug: crossy
 url: https://github.com/bluewings109/crossy
 arch:
