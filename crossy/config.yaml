@@ -19,3 +19,5 @@ schema:
   login_password: password
   # 비워 두면 교차로 목록을 자동으로 갱신하지 않는다.
   data_go_kr_api_key: password?
+  # 위젯·단축어 전용 키(20자 이상). 비워 두면 위젯 조회를 끈다.
+  widget_key: password?
