@@ -1,0 +1,27 @@
+name: 가족 알림판
+description: 벽걸이 TV에 띄우는 가족 일정과 알림
+version: "0.0.0"
+slug: family_board
+arch:
+  - aarch64
+image: ghcr.io/bluewings109/family-board
+startup: application
+boot: auto
+# 백업하는 동안 잠깐 멈춰서 DB가 온전하게 저장되게 한다.
+backup: cold
+# 외부 접속은 Cloudflare Tunnel(https)로 한다. 내부망 포트는 기본으로 열지 않는다.
+ports:
+  8000/tcp: null
+ports_description:
+  8000/tcp: 웹 화면 (점검할 때만 사용, 암호화되지 않음)
+options:
+  night_start: "00:00"
+  night_end: "06:00"
+schema:
+  # 첫 관리자 로그인 코드. 숫자 8자리, 한 번만 쓸 수 있다.
+  admin_code: password?
+  night_start: match(^([01]\d|2[0-3]):[0-5]\d$)
+  night_end: match(^([01]\d|2[0-3]):[0-5]\d$)
+  # 장애 알림. 둘 다 넣어야 보낸다.
+  telegram_bot_token: password?
+  telegram_chat_id: str?
